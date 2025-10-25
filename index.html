@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyobpa Jigten Sumgön - Founder of Drikung Kagyu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .document-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #a8d5ba 0%, #7db89c 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .source {
+            text-align: center;
+            color: #888;
+            margin-bottom: 40px;
+            font-size: 14px;
+        }
+        
+        .main-point {
+            background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%);
+            padding: 30px;
+            border-radius: 25px;
+            margin: 40px 0 30px 0;
+        }
+        
+        .main-point h2 {
+            font-size: 24px;
+            color: #2e7d32;
+            margin-bottom: 0;
+        }
+        
+        .sub-section {
+            background: #e8f5e9;
+            padding: 25px;
+            border-radius: 20px;
+            margin: 30px 0;
+        }
+        
+        .sub-section h3 {
+            font-size: 20px;
+            color: #388e3c;
+            margin-bottom: 15px;
+        }
+        
+        .content {
+            margin: 20px 0;
+        }
+        
+        .bullet {
+            margin: 12px 0 12px 20px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .bullet:before {
+            content: "●";
+            position: absolute;
+            left: 0;
+            color: #66bb6a;
+            font-size: 14px;
+        }
+        
+        .sub-bullet {
+            margin: 8px 0 8px 40px;
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .sub-bullet:before {
+            content: "○";
+            position: absolute;
+            left: 0;
+            color: #81c784;
+            font-size: 12px;
+        }
+        
+        .definition-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .example-box {
+            background: #fff9c4;
+            border-left: 4px solid #fbc02d;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .quote-box {
+            background: #f3e5f5;
+            border-left: 4px solid #9c27b0;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            font-style: italic;
+        }
+        
+        .warning-box {
+            background: #ffebee;
+            border-left: 4px solid #f44336;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .insight-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        th {
+            background: #388e3c;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        tr:nth-child(even) {
+            background: #f5f5f5;
+        }
+        
+        tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .timeline {
+            background: white;
+            border: 3px solid #66bb6a;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin: 20px 0;
+            position: relative;
+            padding-left: 40px;
+        }
+        
+        .timeline-item:before {
+            content: "●";
+            position: absolute;
+            left: 10px;
+            color: #66bb6a;
+            font-size: 20px;
+        }
+        
+        .timeline-date {
+            font-weight: bold;
+            color: #2e7d32;
+            min-width: 150px;
+        }
+        
+        .timeline-content {
+            flex: 1;
+        }
+        
+        .diagram {
+            background: white;
+            border: 3px solid #66bb6a;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .diagram-title {
+            font-size: 20px;
+            color: #2e7d32;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .arrow {
+            font-size: 24px;
+            color: #66bb6a;
+            margin: 10px 0;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .column-box {
+            background: white;
+            border: 3px solid #66bb6a;
+            border-radius: 15px;
+            padding: 25px;
+        }
+        
+        .column-box h4 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 18px;
+            text-align: center;
+        }
+        
+        .synthesis {
+            background: linear-gradient(135deg, #a8d5ba 0%, #7db89c 100%);
+            padding: 40px;
+            border-radius: 25px;
+            margin: 50px 0 30px 0;
+            color: white;
+        }
+        
+        .synthesis h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+            
+            .timeline-item {
+                flex-direction: column;
+            }
+            
+            .timeline-date {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="document-title">
+            Kyobpa Jigten Sumgön<br>
+            <span style="font-size: 28px; font-weight: 400;">Founder of the Drikung Kagyu Lineage</span>
+        </div>
+        
+        <div class="subtitle">
+            A Visual Guide to His Life, Teachings, and Legacy
+        </div>
+        
+        <div class="source">
+            Based on traditional hagiography from the Drikung Kagyu Order<br>
+            Dates: 1143-1217 CE
+        </div>
+
+        <!-- MAIN POINT 1 -->
+        <div class="main-point">
+            <h2><strong>Main Point 1:</strong> What is a Namthar (Sacred Biography)?</h2>
+        </div>
+
+        <div class="definition-box">
+            <strong>Namthar:</strong> A Tibetan Buddhist spiritual biography that blends historical events with miraculous elements, prophecies, and past-life narratives. It's not meant as modern historical biography but as devotional literature that reinforces lineage identity and inspires practice.
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Purpose:</strong> Demonstrates how enlightened realization manifests through particular signs, validates teaching authority through proper transmission, and establishes institutional legitimacy
+            </div>
+            <div class="bullet">
+                <strong>Genre conventions:</strong> Past-life narratives, prophecies fulfilled, miraculous signs at birth and death, recognition by other masters, supernatural abilities
+            </div>
+            <div class="bullet">
+                <strong>Spiritual facts encoded:</strong> Compassion is primary, genuine realization has observable effects, proper lineage transmission authenticates authority
+            </div>
+        </div>
+
+        <!-- MAIN POINT 2 -->
+        <div class="main-point">
+            <h2><strong>Main Point 2:</strong> Past Lives and Cosmic Authorization</h2>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                Jigten Sumgön is presented as an <strong>already-enlightened being</strong> taking rebirth intentionally to benefit others
+            </div>
+            <div class="bullet">
+                Each past life establishes different aspects of his spiritual authority and teaching capacity
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Past Life</th>
+                    <th>Identity</th>
+                    <th>Significance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Limitless kalpas ago</td>
+                    <td>Chakravartin King Tsib-Kyi Mu-Khyu</td>
+                    <td>Father of 1,000 princes, renounced kingdom, became Tathagata Lurik Dronma</td>
+                </tr>
+                <tr>
+                    <td>Later appearance</td>
+                    <td>Bodhisattva Kunsar Wangkur Gyalpo</td>
+                    <td>Already on the bodhisattva path</td>
+                </tr>
+                <tr>
+                    <td>Buddha Kashyapa's time</td>
+                    <td>Potter Gakyong</td>
+                    <td>Ordinary practitioner during previous Buddha era</td>
+                </tr>
+                <tr>
+                    <td>Buddha Shakyamuni's time</td>
+                    <td>Stainless Licchavi</td>
+                    <td>Inseparable from Buddha himself - inner circle disciple</td>
+                </tr>
+                <tr>
+                    <td>Later rebirth</td>
+                    <td>Acharya Nagarjuna</td>
+                    <td>Most important: founder of Madhyamaka philosophy (this identification is crucial)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="sub-section">
+            <h3>2.1 Prophecies Establishing Authority</h3>
+        </div>
+
+        <div class="quote-box">
+            <strong>Yeshe Yongsu Gyepa Sutra:</strong><br>
+            "In the northern snow ranges will appear a being called Ratna Shri. He will benefit my teachings and be renowned in the three worlds."
+        </div>
+
+        <div class="quote-box">
+            <strong>Gongdu Sutra:</strong><br>
+            "At a place called Dri, the Source of the Dharma, Ratna Shri will appear in the Year of the Pig. He will gather a hundred thousand fully ordained monks."
+        </div>
+
+        <div class="quote-box">
+            <strong>Gyalpo Kaithang:</strong><br>
+            "The Lord-King Trisong Detsen will be born in the year of the Pig as the Sugata Ratna Shri. He will gather a hundred thousand bodhisattvas."
+        </div>
+
+        <div class="insight-box">
+            <strong>Why this matters:</strong> These prophecies authenticate his role within Buddhist cosmology and link him to Tibet's imperial past (King Trisong Detsen established Buddhism in Tibet in the 8th century).
+        </div>
+
+        <!-- MAIN POINT 3 -->
+        <div class="main-point">
+            <h2><strong>Main Point 3:</strong> Early Life and Training (Birth - Age ~30)</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">Birth (1143 CE)</div>
+                <div class="timeline-content">
+                    Born to Kyura clan in Kham, eastern Tibet. Father: Naljorpa Dorje (Yamantaka practitioner). Mother: Rakyisa Tsunma. Marvelous signs accompanied birth.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Age 4</div>
+                <div class="timeline-content">
+                    Expert in reading and writing. Learned Yamantaka teachings from father.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Age 8</div>
+                <div class="timeline-content">
+                    Vision of Yamantaka. Father died - family fortunes declined. Supported family by reciting scriptures.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Youth</div>
+                <div class="timeline-content">
+                    While meditating at Tsib Lungmoche, saw all dharmas as "insubstantial appearance, like a reflection in a mirror" - early realization.
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Young adult</div>
+                <div class="timeline-content">
+                    Studied with multiple teachers: Abbot Dharma, Ra-Dreng Gom-Chen (Kadampa teachings), Lama Lhopa Dorje Nyingpo (Guhyasamaja). Already renowned as yogin in Kham.
+                </div>
+            </div>
+        </timeline>
+
+        <div class="example-box">
+            <strong>The Goat Story (Sign of Power):</strong> When offered a goat, it tried to break loose. He pulled back and was dragged, leaving footprints in solid rock that remain to this day - demonstrating his miraculous nature even as a young person.
+        </div>
+
+        <div class="example-box">
+            <strong>Compassionate Action During Drought:</strong> Took food offered to him and distributed it to those starving, saving many lives - early demonstration of bodhisattva compassion over personal gain.
+        </div>
+
+        <!-- MAIN POINT 4 -->
+        <div class="main-point">
+            <h2><strong>Main Point 4:</strong> Meeting Phagmodrupa - The Pivotal Relationship</h2>
+        </div>
+
+        <div class="insight-box">
+            <strong>The Turning Point:</strong> Gonda Pandita from Central Tibet told Jigten Sumgön about Phagmodrupa. Just hearing the name "moved his mind like leaves of a kengdru tree are moved by the wind" - instant recognition of his true guru.
+        </div>
+
+        <div class="sub-section">
+            <h3>4.1 The Journey from Kham to Central Tibet</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Miraculous signs:</strong> Rainbow stretched entire length of journey
+            </div>
+            <div class="bullet">
+                <strong>Protection:</strong> Dorje Lekpa (protector deity) took forms of rabbit and child to attend him
+            </div>
+            <div class="bullet">
+                <strong>Vision:</strong> At dangerous rocky path of Kyere, natural rock formation of six-syllable mantra transformed into vision of Phagmodrupa's face
+            </div>
+            <div class="bullet">
+                <strong>Dedication:</strong> Traveled day and night despite hardship
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>4.2 The Meeting and Transmission</h3>
+        </div>
+
+        <div class="quote-box">
+            Phagmodrupa at midnight when Jigten Sumgön arrived: <strong>"Now all of my disciples are present."</strong>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Offerings made:</strong> Bolt of silk, bolt of cloth, his horse (refused - Phagmodrupa didn't accept animals), bag of food (used for Chakrasamvara feast)
+            </div>
+            <div class="bullet">
+                <strong>Vows received:</strong> Two-Fold Bodhisattva Vow
+            </div>
+            <div class="bullet">
+                <strong>Name received:</strong> Bodhisattva Ratna Shri
+            </div>
+            <div class="bullet">
+                <strong>Transmission:</strong> "As one vessel fills another" - complete teachings of sutra and tantra
+            </div>
+            <div class="bullet">
+                <strong>Duration:</strong> Attended Phagmodrupa for 2 years and 6 months
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>4.3 Tests Establishing Chief Disciple Status</h3>
+        </div>
+
+        <div class="example-box">
+            <strong>The Skull-Cup Incident:</strong><br>
+            An emanation of Vajrayogini died. Lingje Repa made a cup from her skull and collected food from monks. Most gave small portions, Phagmodrupa gave a large amount, but Jigten Sumgön gave even more - "forming a mound that covered the skull-cup like an umbrella." Lingje Repa spontaneously composed 20 verses of praise and offered everything to Jigten Sumgön. From this moment, he was recognized as Phagmodrupa's Chief Disciple.
+        </div>
+
+        <div class="example-box">
+            <strong>The Meditation Hat Test:</strong><br>
+            Phagmodrupa gave three close disciples a foot of red cloth for meditation hats:
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Taklung Thangpa used only what given</li>
+                <li>Lingje Repa added cotton to front</li>
+                <li>Jigten Sumgön added a second foot of cloth, making it much larger</li>
+            </ul>
+            This was considered very auspicious - predicting the scope of his teaching activity.
+        </div>
+
+        <div class="example-box">
+            <strong>The Tsangpo River Test:</strong><br>
+            Phagmodrupa asked: "I think the Tsangpo River is overflowing today. Please go and see."<br><br>
+            Both Jigten Sumgön and Taklung Thangpa saw the river in its normal course. But Jigten Sumgön, understanding there was purpose in the question, replied: <strong>"The river has overflowed, and Central Tibet and Kham are now both under water."</strong><br><br>
+            This foretold the flourishing of his teaching activities across regions. He became known as a <strong>Master of Interdependent Origination</strong> - understanding symbolic/causal connections.
+        </div>
+
+        <div class="diagram">
+            <div class="diagram-title">The Transmission at Death</div>
+            <div style="margin: 30px;">
+                <div style="font-size: 18px; color: #2e7d32; margin-bottom: 15px;">
+                    <strong>Phagmodrupa's Heart Center</strong>
+                </div>
+                <div class="arrow">↓</div>
+                <div style="background: #fff9c4; padding: 20px; border-radius: 10px; margin: 20px auto; max-width: 500px;">
+                    <strong>Radiant five-pronged golden vajra</strong> emanated from heart-center
+                </div>
+                <div class="arrow">↓</div>
+                <div style="font-size: 18px; color: #2e7d32; margin-top: 15px;">
+                    <strong>Dissolved into Jigten Sumgön's Heart Center</strong>
+                </div>
+                <div style="margin-top: 20px; font-style: italic;">
+                    (Seen by all other disciples - public validation of succession)
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN POINT 5 -->
+        <div class="main-point">
+            <h2><strong>Main Point 5:</strong> Retreat and Enlightenment (Seven Years at Echung Cave)</h2>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                After Phagmodrupa's death, gave all belongings to build memorial stupa for his guru
+            </div>
+            <div class="bullet">
+                Received Four Yogas of Mahamudra teaching from Dakpo Gomtsul
+            </div>
+            <div class="bullet">
+                A patroness promised provisions for three years
+            </div>
+            <div class="bullet">
+                Retired to Echung Cave "earnestly wishing to practice the teachings he had received"
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>5.1 The Progress of Realization</h3>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">First 3 Years</div>
+                <div class="timeline-content">
+                    Gained rough understanding of <strong>outer, inner, and secret aspects of interdependent origination</strong>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Key Insight</div>
+                <div class="timeline-content">
+                    Realized that the cause of wandering in samsara is <strong>difficulty of prana entering the avadhuti (central channel)</strong>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Through Prana Practice</div>
+                <div class="timeline-content">
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li>Saw many buddhas and bodhisattvas face-to-face</li>
+                        <li>Had visions of mind purifying the six realms</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Brief Interruption</div>
+                <div class="timeline-content">
+                    Went on pilgrimage to Phagmodru and other holy places, then returned to cave for one-pointed meditation
+                </div>
+            </div>
+        </timeline>
+
+        <div class="sub-section">
+            <h3>5.2 The Crisis and Breakthrough to Buddhahood</h3>
+        </div>
+
+        <div class="warning-box">
+            <strong>The Obstacle:</strong> Just as maras arose for Buddha at enlightenment, and obstacles hindered Milarepa, "the final fruition of Jigten Sumgön's karma arose" - he contracted leprosy and became intensely depressed.
+        </div>
+
+        <div class="diagram">
+            <div class="diagram-title">The Enlightenment Sequence</div>
+            <div style="text-align: left; margin: 30px;">
+                <div style="background: #ffebee; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                    <strong>1. Despair:</strong> "Now, I should die in this solitary place and transfer my consciousness."
+                </div>
+                <div class="arrow" style="text-align: center;">↓</div>
+                <div style="background: #fff9c4; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                    <strong>2. First Prostration to Avalokiteshvara:</strong><br>
+                    "Among sentient beings, I am the worst."<br>
+                    <em>(Recognition of utter failure from self-perspective)</em>
+                </div>
+                <div class="arrow" style="text-align: center;">↓</div>
+                <div style="background: #e3f2fd; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                    <strong>3. Second Prostration:</strong><br>
+                    "I have all the teachings of my guru, including instructions of bardo and consciousness transference, and need have no fear of death."<br>
+                    <em>(Liberation from personal fear)</em>
+                </div>
+                <div class="arrow" style="text-align: center;">↓</div>
+                <div style="background: #f3e5f5; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                    <strong>4. The Pivot - Remembering Others:</strong><br>
+                    "Other beings didn't have these teachings..."<br>
+                    <em>(Shift from self-concern to awareness of others' suffering)</em>
+                </div>
+                <div class="arrow" style="text-align: center;">↓</div>
+                <div style="background: #e8f5e9; padding: 20px; border-radius: 10px; margin: 15px 0;">
+                    <strong>5. Strong Compassion Arose:</strong><br>
+                    Sat down and generated compassionate thoughts toward others
+                </div>
+                <div class="arrow" style="text-align: center;">↓</div>
+                <div style="background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%); padding: 20px; border-radius: 10px; margin: 15px 0; color: white;">
+                    <strong>6. BUDDHAHOOD:</strong><br>
+                    "His sickness left him, like clouds blown away from the sun, and at that moment he attained Buddhahood."
+                </div>
+            </div>
+        </div>
+
+        <div class="insight-box">
+            <strong>This is a classic Mahayana enlightenment narrative:</strong> The gateway to realization is not technique alone but the shift from self-concern to compassion for others. The bodhicitta (awakening mind oriented toward others' liberation) becomes the cause of his own liberation.
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Total duration at Echung Cave:</strong> Seven years
+            </div>
+            <div class="bullet">
+                <strong>Post-enlightenment actions:</strong> Had vision of Seven Taras, took full monastic ordination, stopped eating meat
+            </div>
+            <div class="bullet">
+                <strong>Integration:</strong> Realized unity of discipline (shila) and Mahamudra - ethical conduct and direct realization are inseparable
+            </div>
+        </div>
+
+        <!-- MAIN POINT 6 -->
+        <div class="main-point">
+            <h2><strong>Main Point 6:</strong> Establishing Drikung (Age 37 Onward)</h2>
+        </div>
+
+        <div class="sub-section">
+            <h3>6.1 The Journey North</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                Briefly served as abbot at Phagmodrupa's monastery but left due to conflicts over monastic discipline
+            </div>
+            <div class="bullet">
+                In a vision, Phagmodrupa said: <strong>"Leave this old, silken seat and go to the north. There you will benefit many sentient beings."</strong>
+            </div>
+        </div>
+
+        <div class="example-box">
+            <strong>Miraculous Events on the Journey:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Nyenchen Thanglha protector greeted him</li>
+                <li>At Namra, spirit-king and retinue took Upasaka vow from him; he left footprint as object of devotion</li>
+                <li>Gave meditation instruction to vultures flying overhead - they practiced according to teachings</li>
+                <li>A runaway horse returned at his word</li>
+                <li>Sent an emanation of himself to pacify a war in Bodhgaya</li>
+                <li>At Dam, "stopped the sun" to finish a teaching - day seemed very long, then he said "go home immediately" and it was dawn of next day</li>
+                <li>Brahma (king of gods) requested teachings at Namra Mountain</li>
+                <li>Water "which has no mind" listened and made the sound "Nagarjuna"</li>
+            </ul>
+        </div>
+
+        <div class="sub-section">
+            <h3>6.2 Founding of Drikung Jangchubling</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Age 37 (1180 CE):</strong> Established Drikung Jangchubling, which became the main seat of Drikung Kagyu
+            </div>
+            <div class="bullet">
+                <strong>Supervisor:</strong> Pon Gompa Dorje Senge appointed for construction
+            </div>
+            <div class="bullet">
+                <strong>Protectors:</strong> Nine great dharma protectors of Tibet - five bowed at his feet and took Upasaka vow:
+                <div class="sub-bullet">Barlha</div>
+                <div class="sub-bullet">Sogra</div>
+                <div class="sub-bullet">Chuphen Luwang</div>
+                <div class="sub-bullet">Terdrom Menmo</div>
+                <div class="sub-bullet">Namgyal Karpo</div>
+            </div>
+        </div>
+
+        <div class="example-box">
+            <strong>Creating Water Sources:</strong> Water was scarce at Drikung. He gave 108 turquoise to attendant Rinchen Drak to hide in various places. Each became a water source. Rinchen Drak kept one for himself - it turned into a one-eyed frog and became the stream Chumik Shara. Most streams dried when Drikung was destroyed by fire in 14th century, but some remain.
+        </div>
+
+        <!-- MAIN POINT 7 -->
+        <div class="main-point">
+            <h2><strong>Main Point 7:</strong> Teaching Activities and Miraculous Events</h2>
+        </div>
+
+        <div class="sub-section">
+            <h3>7.1 The Scale of Teaching</h3>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Time Period</th>
+                    <th>Number of Disciples</th>
+                    <th>Significant Events</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Early period</td>
+                    <td>55,525 followers</td>
+                    <td>Matro (Naga King) became monastery patron</td>
+                </tr>
+                <tr>
+                    <td>Mid period</td>
+                    <td>70,000 disciples</td>
+                    <td>Most intelligent attained enlightenment in one lifetime</td>
+                </tr>
+                <tr>
+                    <td>Peak</td>
+                    <td>100,000 monks (at one rainy season retreat)</td>
+                    <td>Distributed "morality sticks" to count attendance</td>
+                </tr>
+                <tr>
+                    <td>After dispersal</td>
+                    <td>130,000 gathered again</td>
+                    <td>Even after sending 2,700 each to Lachi, Tsari, and Kailash</td>
+                </tr>
+                <tr>
+                    <td>Fourth successor's time</td>
+                    <td>180,000 disciples</td>
+                    <td>Lineage continued to grow after his death</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="sub-section">
+            <h3>7.2 Dispersal to Sacred Sites</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Mount Kailash:</strong> 55,525 disciples under Panchen Guya Kangpa
+            </div>
+            <div class="bullet">
+                <strong>Lachi:</strong> 55,525 disciples under Geshe Yakru Paldrak
+            </div>
+            <div class="bullet">
+                <strong>Tsari:</strong> 55,525 disciples under Dordzin Gowoche
+            </div>
+            <div class="bullet">
+                <strong>Debsa Thil:</strong> Chenga Drakpa Jungne sent as Vajra Regent
+            </div>
+        </div>
+
+        <div class="insight-box">
+            <strong>Strategic significance:</strong> By establishing practice communities at major pilgrimage sites throughout Tibet and the Himalayas, he ensured the lineage would have geographical spread and institutional stability beyond the main monastery.
+        </div>
+
+        <div class="sub-section">
+            <h3>7.3 Key Practices and Activities</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Main yidam practice:</strong> Chakrasamvara of Five Deities - he sometimes manifested in this form to train difficult disciples
+            </div>
+            <div class="bullet">
+                <strong>Sojong ceremonies:</strong> Purification on new and full moons maintained at Brahma's request
+            </div>
+            <div class="bullet">
+                <strong>Stupa building:</strong> Created "Auspicious Stupa of Many Doors" with 2,800 doors (for 2,800 yidams received from dakinis)
+            </div>
+            <div class="bullet">
+                <strong>Monastery work:</strong> Continued caring for Densa Thil, visited Dakla Gampo (Gampopa's monastery), repaired Samye
+            </div>
+            <div class="bullet">
+                <strong>Teaching signs:</strong> Whenever he taught, rainbows appeared and gods rained flowers from sky
+            </div>
+        </div>
+
+        <div class="example-box">
+            <strong>Seeing the Chakrasamvara Mandala:</strong> Near Drikung Thil was a rock called "Lion-Shoulder" which he saw as the mandala of Chakrasamvara. He established a monastery there and built another Auspicious Stupa using special methods. Karmapa Dusum Khyenpa later saw the entire area of Drikung as the Mandala of Chakrasamvara.
+        </div>
+
+        <div class="example-box">
+            <strong>Refusing the Dakinis' Invitation:</strong> Lama Shang said, "This year, the dakinis of Oddiyana will come to invite me and the great Drikungpa to join them. He is a master of interdependent origination and won't have to go there, but I should go." The dakinis came for Lama Shang and he passed away. When they came for Jigten Sumgön, he refused. The dakinis changed their invitation into a supplication for his longevity, and all dakas/dakinis made offerings and promised to guide his disciples.
+        </example-box>
+
+        <!-- MAIN POINT 8 -->
+        <div class="main-point">
+            <h2><strong>Main Point 8:</strong> Recognition by Other Great Masters</h2>
+        </div>
+
+        <div class="sub-section">
+            <h3>8.1 Shakya Shri Bhadra (Ceylonese Scholar)</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                A Ceylonese Arhat gave white lotus to Mahapandita Shakya Shri Bhadra's brother, requesting it be given to "Nagarjuna in Tibet"
+            </div>
+            <div class="bullet">
+                Shakya Shri came to Tibet ordaining many monks but didn't know where Nagarjuna was
+            </div>
+        </div>
+
+        <div class="example-box">
+            <strong>The Blood Incident:</strong><br><br>
+            One of Jigten Sumgön's ordinary disciples asked Shakya Shri for ordination robes. There were none left. He insisted strongly. An attendant pushed him away - he fell and blood flowed from his nose.<br><br>
+            For six days after, Tara didn't appear to Shakya Shri during his morning Seven-Branch Prayer. On the seventh day she appeared <strong>with her back turned toward him.</strong><br><br>
+            Tara: "Your attendant beat a disciple of Nagarjuna and brought blood from his nose."<br><br>
+            To purify: Make as many dharma-robes as you have years and offer to fully-ordained monks without robes.<br><br>
+            <strong>Result:</strong> Shakya Shri realized Jigten Sumgön was Nagarjuna's incarnation and sent the white lotus with many offerings and verses of praise.
+        </div>
+
+        <div class="insight-box">
+            This story establishes Jigten Sumgön as <strong>Nagarjuna reborn</strong> - founder of Madhyamaka (Middle Way) philosophy, one of the most important figures in Buddhist intellectual history.
+        </div>
+
+        <div class="sub-section">
+            <h3>8.2 Karmapa Dusum Khyenpa</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                The First Karmapa came to Drikung after visiting Daklha Gampo
+            </div>
+            <div class="bullet">
+                Received warmly at Bam Thang in Drikung
+            </div>
+        </div>
+
+        <div class="two-column">
+            <div class="column-box">
+                <h4>First Vision (Outdoor)</h4>
+                <p>Saw Jigten Sumgön as <strong>the Buddha</strong></p>
+                <p>Two chief disciples as <strong>Shariputra and Maudgalyayana</strong> (Buddha's two chief disciples)</p>
+                <p>Surrounded by <strong>Arhats</strong></p>
+            </div>
+            <div class="column-box">
+                <h4>Second Vision (Serkhang Hall)</h4>
+                <p>Saw Jigten Sumgön as <strong>the Buddha</strong></p>
+                <p>Two chief disciples as <strong>Maitreya and Manjushri</strong> (bodhisattvas of loving-kindness and wisdom)</p>
+                <p>Surrounded by <strong>Bodhisattvas</strong></p>
+            </div>
+        </div>
+
+        <div class="insight-box">
+            <strong>Significance:</strong> The First Karmapa's recognition established parity between Karma Kagyu and Drikung Kagyu lineages. Both visions (Hinayana perspective with arhats, Mahayana perspective with bodhisattvas) show Jigten Sumgön embodying the complete Buddhist path.
+        </div>
+
+        <div class="sub-section">
+            <h3>8.3 Dru Kyamo from Sakya</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                Great scholar came from Sakya to <strong>debate</strong> with Jigten Sumgön
+            </div>
+            <div class="bullet">
+                When he saw Jigten Sumgön's face, saw him as <strong>the Buddha himself</strong>
+            </div>
+            <div class="bullet">
+                Two chief disciples appeared as Shariputra and Maudgalyayana
+            </div>
+            <div class="bullet">
+                <strong>"There was no way he could debate"</strong> after this vision
+            </div>
+            <div class="bullet">
+                His devotion blossomed and he became principal disciple, later called <strong>Ngorje Repa</strong>
+            </div>
+            <div class="bullet">
+                Wrote "Thegchen Tenpai Nyingpo" as commentary on Jigten Sumgön's teachings
+            </div>
+        </div>
+
+        <!-- MAIN POINT 9 -->
+        <div class="main-point">
+            <h2><strong>Main Point 9:</strong> The Gongchig and Key Disciples</h2>
+        </div>
+
+        <div class="definition-box">
+            <strong>Gongchig (Single Intention):</strong> Compilation of Jigten Sumgön's teachings by disciple Chenga Sherab Jungne, containing 150 topics and 40 appendices - "the essence of the instructions of sutra and tantra."
+        </div>
+
+        <div class="sub-section">
+            <h3>9.1 Categories of Disciples</h3>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Leaders</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Chief Disciples</td>
+                    <td>Two Chengas (Sherab Jungne & Drakpa Jungne)</td>
+                    <td>Primary successors and compilers</td>
+                </tr>
+                <tr>
+                    <td>Philosophers</td>
+                    <td>Great Abbot Gurawa, Nyo Gyalwa Lhanangpa, Gar Choding, Palchen Choye, others</td>
+                    <td>Intellectual leadership</td>
+                </tr>
+                <tr>
+                    <td>Vinaya-holders</td>
+                    <td>Thakma Dulzin, Dakpo Duldzin</td>
+                    <td>Monastic discipline specialists</td>
+                </tr>
+                <tr>
+                    <td>Kadampa Geshes</td>
+                    <td>Kyo Dorje Nyingpo, others</td>
+                    <td>Mind training tradition holders</td>
+                </tr>
+                <tr>
+                    <td>Translators</td>
+                    <td>Nup, Phakpa, others</td>
+                    <td>Text translation and preservation</td>
+                </tr>
+                <tr>
+                    <td>Tantrikas</td>
+                    <td>Tre, Ngok, others</td>
+                    <td>Vajrayana practice leaders</td>
+                </tr>
+                <tr>
+                    <td>Yogins</td>
+                    <td>Dudsi, Belpo, others</td>
+                    <td>Intensive meditation practitioners</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="insight-box">
+            <strong>Realization levels among disciples:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px;">
+                <li>Most intelligent: Attained enlightenment in one lifetime</li>
+                <li>Lesser intelligence: Attained various bhumis (bodhisattva levels)</li>
+                <li>Everyone else: At minimum realized the nature of their own mind</li>
+            </ul>
+        </div>
+
+        <div class="sub-section">
+            <h3>9.2 Succession Planning</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                Wanted lineage to pass through his family clan, the <strong>Drugyal Kyura</strong>
+            </div>
+            <div class="bullet">
+                Sent Palchen Shri Phukpa to Kham to teach his family members
+            </div>
+            <div class="bullet">
+                Family moved to Central Tibet - succession through Kyura clan continues to present
+            </div>
+            <div class="bullet">
+                First asked <strong>Chenga Sherab Jungne</strong> to be successor - he declined out of modesty
+            </div>
+            <div class="bullet">
+                Then asked <strong>Great Abbot Gurawa Tsultrim Dorje</strong> - he agreed
+            </div>
+        </div>
+
+        <!-- MAIN POINT 10 -->
+        <div class="main-point">
+            <h2><strong>Main Point 10:</strong> Death, Relics, and Post-Mortem Activity</h2>
+        </div>
+
+        <div class="sub-section">
+            <h3>10.1 Final Predictions</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                Predicted period of decline for Drikung lineage
+            </div>
+            <div class="bullet">
+                Planted stick used for cleaning teeth: "When this stick has reached a certain height, I will return."
+            </div>
+            <div class="bullet">
+                Foretold coming of <strong>Gyalwa Kunga Rinchen</strong>, 15th successor
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>10.2 The Parinirvana</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Age 75, Fire-Ox Year (1217 CE):</strong> Entered parinirvana "to encourage lazy ones to the Dharma"
+            </div>
+            <div class="bullet">
+                <strong>Cremation date:</strong> 13th day of Vaishaka (month of Buddha's birth, enlightenment, and death)
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>10.3 Signs at Cremation (Authentication of Realization)</h3>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Sign</th>
+                    <th>Description</th>
+                    <th>Significance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Gods' offerings</td>
+                    <td>Created clouds of offerings</td>
+                    <td>Recognition by deities</td>
+                </tr>
+                <tr>
+                    <td>Flower rain</td>
+                    <td>Rained from sky to level of one's knees</td>
+                    <td>Cosmic celebration</td>
+                </tr>
+                <tr>
+                    <td>Skull</td>
+                    <td>Totally untouched by fire</td>
+                    <td>Indestructible vajra body</td>
+                </tr>
+                <tr>
+                    <td>Brain</td>
+                    <td>Appeared as <strong>Mandala of 62 Deities of Chakrasamvara</strong> "as clear as if skilled artisan made it"</td>
+                    <td>Mind inseparable from yidam deity</td>
+                </tr>
+                <tr>
+                    <td>Heart</td>
+                    <td>Untouched by fire, turned beautiful golden color</td>
+                    <td>Compassion (bodhicitta) perfected</td>
+                </tr>
+                <tr>
+                    <td>Relics</td>
+                    <td>Countless appeared</td>
+                    <td>Body, speech, mind blessings</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="insight-box">
+            <strong>What the relics demonstrate:</strong> "This showed that he was an incarnation of the Buddha himself" - the physical body manifesting the complete realization through signs visible to all.
+        </div>
+
+        <div class="sub-section">
+            <h3>10.4 Memorial Stupas</h3>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>"Sage, Overpowerer of the Three Worlds":</strong> Built on Senge Phungpa Mountain (where Chenga saw Jigten Sumgön in vision), contained his heart and relics
+            </div>
+            <div class="bullet">
+                <strong>"Body-Essence, Ornament of the World":</strong> Made of clay mixed with jewel dust, saffron, and incense, contained his skull and brain, plus Atisha's Vinaya texts and 100,000-Verse Prajnaparamita
+            </div>
+        </div>
+
+        <div class="sub-section">
+            <h3>10.5 Current Activity</h3>
+        </div>
+
+        <div class="quote-box">
+            "Jigten Sumgön now abides in the <strong>Eastern Great All-Pervading Buddha Field</strong>, surrounded by limitless numbers of disciples from this earth who died with strong devotion to him. When such people die, they will be reborn there immediately and Jigten Sumgön then places his hand gently on their heads, giving blessing and welcoming them there."
+        </div>
+
+        <div class="insight-box">
+            This establishes ongoing relationship between practitioner and teacher beyond death - devotion creates karmic connection that determines rebirth in his pureland.
+        </div>
+
+        <!-- SYNTHESIS -->
+        <div class="synthesis">
+            <h2>🔮 Synthesis: Core Themes and Functions</h2>
+            
+            <div style="margin-top: 30px;">
+                <h3 style="font-size: 22px; margin-bottom: 15px;">1. Interdependent Origination as Signature Teaching</h3>
+                <p style="margin-bottom: 20px;">
+                    Repeatedly called "Master of Interdependent Origination" - this is his distinctive realization and teaching emphasis, bridging philosophical understanding with direct yogic insight into how phenomena arise dependently.
+                </p>
+
+                <h3 style="font-size: 22px; margin-bottom: 15px;">2. Integration of Discipline and Mahamudra</h3>
+                <p style="margin-bottom: 20px;">
+                    "Realized the unity of discipline (shila) and Mahamudra" - integrating monastic ethics with direct realization. Not crazy wisdom but structured enlightenment through proper conduct and meditation.
+                </p>
+
+                <h3 style="font-size: 22px; margin-bottom: 15px;">3. Bodhisattva Compassion as Gateway</h3>
+                <p style="margin-bottom: 20px;">
+                    His enlightenment came not through isolated technique but through arising of compassion when facing death - quintessentially Mahayana formulation where others' welfare becomes the cause of one's own liberation.
+                </p>
+
+                <h3 style="font-size: 22px; margin-bottom: 15px;">4. Institutional Authority</h3>
+                <p style="margin-bottom: 20px;">
+                    Massive numbers of disciples, recognition by other lineages, miraculous signs, and prophecies all establish Drikung Kagyu's legitimacy within Tibetan Buddhist institutional ecology.
+                </p>
+
+                <h3 style="font-size: 22px; margin-bottom: 15px;">5. The Place Itself as Sacred</h3>
+                <p style="margin-bottom: 20px;">
+                    Drikung presented as Chakrasamvara mandala where even insects won't be reborn in lower realms - sacralizing geography to draw pilgrims and students.
+                </p>
+
+                <h3 style="font-size: 22px; margin-bottom: 15px;">6. Nagarjuna Connection</h3>
+                <p style="margin-bottom: 20px;">
+                    Identification as Nagarjuna reborn links Drikung Kagyu to foundational Buddhist philosophy (Madhyamaka) and establishes intellectual-contemplative integration.
+                </p>
+            </div>
+        </div>
+
+        <div class="main-point" style="margin-top: 40px;">
+            <h2 style="text-align: center;">Application to Tergar Studies</h2>
+        </div>
+
+        <div class="content">
+            <div class="bullet">
+                <strong>Tergar Connection:</strong> Both Tergar (through Karma Kagyu) and Drikung Kagyu trace back through Gampopa → Milarepa → Marpa
+            </div>
+            <div class="bullet">
+                <strong>Emphasis Difference:</strong> Karma Kagyu emphasized Milarepa's yogic transmission; Drikung Kagyu emphasized Phagmodrupa's integration of discipline with realization
+            </div>
+            <div class="bullet">
+                <strong>Your Work Resonance:</strong> The emphasis on monastic discipline alongside Mahamudra resonates with your interest in bridging contemplative practice with professional ethical frameworks in counseling
+            </div>
+            <div class="bullet">
+                <strong>Anti-Self Psychology:</strong> The enlightenment narrative (shift from self-concern to compassion) demonstrates the dissolution of self-focus as liberation rather than self-cultivation
+            </div>
+        </div>
+
+        <div class="definition-box" style="margin-top: 30px;">
+            <strong>Reading Namthar Literature:</strong> Not meant as modern historical biography but as liturgical text that reinforces lineage identity and inspires devotion. The "facts" are spiritual/doctrinal: genuine realization manifests in particular ways, compassion is primary, proper transmission authenticates authority.
+        </div>
+
+    </div>
+</body>
+</html>
